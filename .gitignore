@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Build output and desktop release files
+desktop/release/
+desktop/web/
+desktop/build/
+desktop/out/
+
+# Android build output and generated native assets
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/capacitor-cordova-android-plugins/build/
+frontend/android/local.properties
+
+# Local data and logs
+backend/data/
+*.log
+
+# Freebuff local metadata
+.freebuff/
+.cloud-attachments/
